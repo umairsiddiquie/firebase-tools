@@ -218,7 +218,7 @@
     "@types/react": "^18.2.58",
     "@types/react-dom": "^18.2.19",
     "@types/retry": "^0.12.1",
-    "@types/semver": "^6.0.0",
+    "@types/semver": "^7.7.1",
     "@types/sinon": "^9.0.10",
     "@types/sinon-chai": "^3.2.2",
     "@types/stream-json": "^1.7.2",
@@ -249,7 +249,7 @@
     "googleapis": "^105.0.0",
     "mocha": "^11.7.1",
     "mock-fs": "5.2.0",
-    "next": "^14.1.0",
+    "next": "^15.5.18",
     "nock": "^13.0.5",
     "node-mocks-http": "^1.11.0",
     "nyc": "^15.1.0",
@@ -289,7 +289,7 @@
     "picomatch": "^2.3.2",
     "qs": "^6.14.2",
     "tar": "^7.5.11",
-    "basic-ftp": "^5.2.2",
+    "basic-ftp": "^5.3.1",
     "@babel/traverse": "^7.23.2"
   }
 }
